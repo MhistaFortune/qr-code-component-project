@@ -24,8 +24,8 @@ This project is a solution to the QR code component challenge on Frontend Mentor
 
 ## Demo
 
-- **Solution URL:** [Add solution URL here](https://your-solution-url.com)
-- **Live Site URL:** [Add live site URL here](https://your-live-site-url.com)
+- **Solution URL:** [Add solution URL here](https://github.com/MhistaFortune/qr-code-component-project)
+- **Live Site URL:** [Add live site URL here](https://qr-code-component-project-eosin.vercel.app/)
 
 ## Built With
 
@@ -44,7 +44,7 @@ This project is a solution to the QR code component challenge on Frontend Mentor
 ### Installation
 
 ```sh
-git clone https://github.com/your-username/qr-code-component-app.git
+git clone https://github.com/MhistaFortune/qr-code-component-project
 cd qr-code-component-app
 npm install
 ```
